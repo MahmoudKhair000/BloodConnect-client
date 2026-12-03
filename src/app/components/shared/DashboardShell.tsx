@@ -12,6 +12,8 @@ import {
   X,
   LogOut,
   ShieldCheck,
+  Package,
+  ClipboardCheck,
 } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { useAuth } from "@/app/components/shared/AuthProvider";
@@ -35,6 +37,9 @@ const hospitalNav: NavItem[] = [
   { label: "Overview", href: "/hospital/dashboard", icon: LayoutDashboard },
   { label: "Requisitions", href: "/hospital/requests", icon: ClipboardList },
   { label: "Request candidates", href: "/hospital/matching", icon: Users },
+  { label: "Inventory", href: "/hospital/inventory", icon: Package },
+  { label: "Donations", href: "/hospital/donations", icon: ClipboardCheck },
+  { label: "Reviews", href: "/hospital/reviews", icon: ShieldCheck },
   { label: "Staff", href: "/hospital/staff", icon: ShieldCheck },
   { label: "Hospital profile", href: "/hospital/account", icon: Settings },
 ];

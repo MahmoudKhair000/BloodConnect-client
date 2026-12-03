@@ -21,7 +21,9 @@ The appearance toggle follows the operating-system theme on first visit and reme
 ## Current API-backed workflows
 
 - Donor registration and login, donor profile display, and blood-request browsing by exact blood group.
-- Hospital staff login, hospital profile display/update, staff listing, and blood-request listing/creation.
+- Hospital staff login, hospital profile display/update, staff listing, and blood-request listing/creation/status transitions.
 - Linked donor candidates, with credentials and contact information excluded.
-
-The API does not currently expose donation history, booking/scheduling, inventory, donor matching actions, or reviews. Those views explain the missing API capability instead of showing sample records.
+- Hospital inventory viewing and hospital-admin inventory adjustments.
+- Scheduled, collected, verified, rejected, and expired donation workflows.
+- Donor donation history and editable donor profile details.
+- Collected-donation review, expiry-date editing, and verification/rejection actions for authorized staff.

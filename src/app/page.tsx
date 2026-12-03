@@ -116,8 +116,9 @@ export default function Home() {
 						))}
 					</div>
 					<p className="mx-auto mt-8 max-w-7xl px-5 text-xs leading-5 text-slate-500 sm:px-8">
-						Request matching currently uses blood group only. Scheduling,
-						inventory, and donation history are not yet exposed by the API.
+						Request matching currently uses blood group and linked candidates.
+						Staff can also manage inventory, status transitions, donations,
+						and verifier reviews through the API.
 					</p>
 				</section>
 			</main>
